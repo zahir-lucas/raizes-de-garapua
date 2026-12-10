@@ -54,6 +54,7 @@
   .nav ul a:hover{opacity:1;color:var(--sol)}
   .nav .btn{padding:.6rem 1.1rem;font-size:.9rem}
   @media (max-width:820px){.nav ul{display:none}}
+  @media (max-width:380px){.logo{font-size:1.15rem}.nav .btn{padding:.6rem .9rem}}
 
   /* ===== Hero ===== */
   .hero{position:relative;color:#fff;padding-block:clamp(4rem,10vw,8rem) clamp(6rem,12vw,9rem);overflow:hidden;
@@ -73,7 +74,12 @@
   @media (max-width:760px){
     .hero::before{background:linear-gradient(180deg,rgba(11,53,80,.55),rgba(11,53,80,.85))}
   }
-  @media (max-width:600px){.hero h1 .quebra{display:none}}
+  /* Celular: 3 linhas fixas; a fonte acompanha a largura da tela para "Águas Cristalinas que" caber inteira */
+  @media (max-width:600px){
+    .hero h1{font-size:calc(8.7vw - 4px)!important;max-width:none}
+    .hero h1 .linha{display:block;white-space:nowrap}
+    .hero h1 .quebra{display:none}
+  }
   .hero h1{font-size:clamp(2.6rem,1.6rem + 5vw,5rem);color:var(--sol);text-shadow:0 4px 0 rgba(0,0,0,.18);max-width:20ch;margin-bottom:1.25rem}
   .hero p{font-size:clamp(1.05rem,1rem + .5vw,1.35rem);max-width:52ch;margin-bottom:2rem;opacity:.95}
   .hero-ctas{display:flex;flex-wrap:wrap;gap:1rem;margin-bottom:2.5rem}
@@ -186,7 +192,7 @@
     </video>
     <div class="wrap">
       <span class="tag">Morro de São Paulo · Garapuá · Bahia</span>
-      <h1 class="display">O Manguezal de Águas Cristalinas que<br class="quebra"> só a gente mostra.</h1>
+      <h1 class="display"><span class="linha">O Manguezal de</span> <span class="linha">Águas Cristalinas que</span><br class="quebra"> <span class="linha">só a gente mostra.</span></h1>
       <p>Somos os pioneiros do Passeio do Manguezal de Águas Cristalinas. Quadriciclo, buggy, 4x4, lancha, jet ski e canoa havaiana com quem nasceu e cresceu por aqui.</p>
       <div class="hero-ctas">
         <a class="btn btn-whats js-whats" data-msg="Olá! Quero reservar o Passeio do Manguezal de Águas Cristalinas." href="#">
