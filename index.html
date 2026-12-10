@@ -111,13 +111,16 @@
   @media (max-width:760px){.destaque{grid-template-columns:1fr}.destaque .foto{min-height:220px}}
   /* Card com vídeo: o vídeo é vertical, então a coluna dele fica em formato retrato */
   .destaque:has(.foto-video){grid-template-columns:minmax(0,380px) 1fr}
-  .foto-video{position:relative;overflow:hidden;aspect-ratio:3/4!important;min-height:0!important}
+  .foto-video{position:relative;overflow:hidden}
+  .destaque .foto-video{aspect-ratio:3/4!important;min-height:0!important}
+  /* Cards normais mantêm 4:3 para a grade ficar alinhada; o vídeo vertical é recortado no centro */
+  .card-video{object-position:center 50%}
   .card-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
   .foto-video::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(11,53,80,.85))}
   .foto-video .display{position:relative;z-index:1}
   @media (max-width:760px){
     .destaque:has(.foto-video){grid-template-columns:1fr}
-    .foto-video{aspect-ratio:4/5!important}
+    .destaque .foto-video{aspect-ratio:4/5!important}
   }
 
   /* ===== Como funciona ===== */
@@ -258,7 +261,12 @@
         </article>
 
         <article class="passeio revelar">
-          <div class="foto" style="--c1:#B5651D;--c2:#F2A541"><span class="display">Quadriciclo</span></div>
+          <div class="foto foto-video" style="--c1:#B5651D;--c2:#F2A541">
+            <video class="card-video" autoplay muted loop playsinline preload="metadata" poster="midia/quadriciclo-poster.jpg" aria-hidden="true">
+              <source src="midia/quadriciclo.mp4" type="video/mp4">
+            </video>
+            <span class="display">Quadriciclo</span>
+          </div>
           <div class="corpo"><h3>Quadriciclo até Garapuá</h3><p>Natureza e adrenalina pelas trilhas até uma das praias mais charmosas de Tinharé. A trilha muda com a estação, e cada época tem seu cenário.</p>
           <a class="btn btn-dark js-whats" data-msg="Olá! Quero o roteiro do passeio de QUADRICICLO para Garapuá." href="#"><svg><use href="#whats"/></svg>Ver roteiro</a></div>
         </article>
