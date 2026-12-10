@@ -112,7 +112,7 @@
   /* Card com vídeo: o vídeo é vertical, então a coluna dele fica em formato retrato */
   .destaque:has(.foto-video){grid-template-columns:minmax(0,380px) 1fr}
   .foto-video{position:relative;overflow:hidden}
-  .destaque .foto-video{aspect-ratio:3/4!important;min-height:0!important}
+  .destaque .foto-video{aspect-ratio:2/4!important;min-height:0!important}
   /* Cards normais mantêm 4:3 para a grade ficar alinhada; o vídeo vertical é recortado no centro */
   .card-video{object-position:center 50%}
   .card-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
@@ -120,7 +120,7 @@
   .foto-video .display{position:relative;z-index:1}
   @media (max-width:760px){
     .destaque:has(.foto-video){grid-template-columns:1fr}
-    .destaque .foto-video{aspect-ratio:4/5!important}
+    .destaque .foto-video{aspect-ratio:4/2!important}
   }
 
   /* ===== Como funciona ===== */
