@@ -73,7 +73,8 @@
   @media (max-width:760px){
     .hero::before{background:linear-gradient(180deg,rgba(11,53,80,.55),rgba(11,53,80,.85))}
   }
-  .hero h1{font-size:clamp(2.6rem,1.6rem + 5vw,5rem);color:var(--sol);text-shadow:0 4px 0 rgba(0,0,0,.18);max-width:14ch;margin-bottom:1.25rem}
+  @media (max-width:600px){.hero h1 .quebra{display:none}}
+  .hero h1{font-size:clamp(2.6rem,1.6rem + 5vw,5rem);color:var(--sol);text-shadow:0 4px 0 rgba(0,0,0,.18);max-width:20ch;margin-bottom:1.25rem}
   .hero p{font-size:clamp(1.05rem,1rem + .5vw,1.35rem);max-width:52ch;margin-bottom:2rem;opacity:.95}
   .hero-ctas{display:flex;flex-wrap:wrap;gap:1rem;margin-bottom:2.5rem}
   .stats{display:flex;flex-wrap:wrap;gap:1rem 2.5rem}
@@ -185,7 +186,7 @@
     </video>
     <div class="wrap">
       <span class="tag">Morro de São Paulo · Garapuá · Bahia</span>
-      <h1 class="display">O manguezal de águas cristalinas que só a gente mostra</h1>
+      <h1 class="display">O Manguezal de Águas Cristalinas que<br class="quebra"> só a gente mostra.</h1>
       <p>Somos os pioneiros do Passeio do Manguezal de Águas Cristalinas. Quadriciclo, buggy, 4x4, lancha, jet ski e canoa havaiana com quem nasceu e cresceu por aqui.</p>
       <div class="hero-ctas">
         <a class="btn btn-whats js-whats" data-msg="Olá! Quero reservar o Passeio do Manguezal de Águas Cristalinas." href="#">
