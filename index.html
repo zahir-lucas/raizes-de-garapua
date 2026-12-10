@@ -110,8 +110,8 @@
   .selo{background:var(--sol);color:var(--fundo);font-weight:800;padding:.3rem .7rem;border-radius:8px;font-size:.8rem;align-self:flex-start}
   @media (max-width:760px){.destaque{grid-template-columns:1fr}.destaque .foto{min-height:220px}}
   /* Card com vídeo: o vídeo é vertical, então a coluna dele fica em formato retrato */
-  .destaque:has(.foto-video){grid-template-columns:minmax(0,340px) 1fr}
-  .foto-video{position:relative;overflow:hidden;aspect-ratio:288/444!important;min-height:0!important}
+  .destaque:has(.foto-video){grid-template-columns:minmax(0,380px) 1fr}
+  .foto-video{position:relative;overflow:hidden;aspect-ratio:3/4!important;min-height:0!important}
   .card-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
   .foto-video::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(11,53,80,.85))}
   .foto-video .display{position:relative;z-index:1}
