@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raízes de Garapuá | Passeios em Morro de São Paulo e Garapuá</title>
+<meta name="description" content="Pioneiros do Passeio do Manguezal de Águas Cristalinas. Quadriciclo, buggy, 4x4, lancha, jet ski, canoa havaiana, transfers e aluguéis em Morro de São Paulo e Garapuá.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  /* ===== Paleta tirada do perfil: turquesa do mar, amarelo dos títulos, azul profundo ===== */
+  :root{
+    --mar:#22AFC0;        /* turquesa dos destaques */
+    --mar-claro:#BFEFF3;
+    --fundo:#0B3550;      /* azul profundo */
+    --sol:#FFD23F;        /* amarelo dos títulos dos posts */
+    --areia:#FFF7E8;
+    --mangue:#2E7D4F;
+    --texto:#14323F;
+    --raio:20px;
+    --sombra:0 10px 30px rgba(11,53,80,.15);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Nunito',system-ui,sans-serif;color:var(--texto);background:var(--areia);line-height:1.6;font-size:clamp(1rem,.95rem + .25vw,1.125rem)}
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  .wrap{width:min(1120px,100% - 2.5rem);margin-inline:auto}
+  .display{font-family:'Luckiest Guy',cursive;letter-spacing:.5px;line-height:1.05;font-weight:400}
+  section{padding-block:clamp(3.5rem,8vw,6.5rem)}
+  h2.display{font-size:clamp(2rem,1.4rem + 3vw,3.25rem);color:var(--fundo);margin-bottom:.75rem}
+  .lead{max-width:60ch;opacity:.85;margin-bottom:2.5rem}
+  .tag{display:inline-block;background:var(--sol);color:var(--fundo);font-weight:800;font-size:.8rem;padding:.35rem .8rem;border-radius:999px;text-transform:uppercase;letter-spacing:.06em;margin-bottom:1rem}
+
+  /* ===== Botões ===== */
+  .btn{display:inline-flex;align-items:center;gap:.6rem;font-weight:800;text-decoration:none;padding:1rem 1.5rem;border-radius:999px;transition:transform .2s ease, box-shadow .2s ease;min-height:48px}
+  .btn:hover{transform:translateY(-2px)}
+  .btn:focus-visible{outline:3px solid var(--sol);outline-offset:3px}
+  .btn-whats{background:#25D366;color:#06301A;box-shadow:0 8px 24px rgba(37,211,102,.35)}
+  .btn-ghost{border:2px solid #fff;color:#fff}
+  .btn-dark{background:var(--fundo);color:#fff}
+  .btn svg{width:22px;height:22px;flex-shrink:0}
+
+  /* ===== Topo ===== */
+  header{position:sticky;top:0;z-index:50;background:rgba(11,53,80,.92);backdrop-filter:blur(8px)}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding-block:.8rem}
+  .logo{font-family:'Luckiest Guy',cursive;color:#fff;font-size:1.4rem;text-decoration:none;display:flex;align-items:center;gap:.5rem}
+  .logo span{color:var(--sol)}
+  .nav ul{display:flex;gap:1.5rem;list-style:none}
+  .nav ul a{color:#fff;text-decoration:none;font-weight:600;opacity:.85}
+  .nav ul a:hover{opacity:1;color:var(--sol)}
+  .nav .btn{padding:.6rem 1.1rem;font-size:.9rem}
+  @media (max-width:820px){.nav ul{display:none}}
+
+  /* ===== Hero ===== */
+  .hero{position:relative;color:#fff;padding-block:clamp(4rem,10vw,8rem) clamp(6rem,12vw,9rem);overflow:hidden;
+    /* TROQUE pela melhor foto do manguezal: url('fotos/manguezal.jpg') center/cover */
+    background:
+      linear-gradient(180deg,rgba(11,53,80,.55),rgba(11,53,80,.85)),
+      radial-gradient(circle at 80% 20%,#5AD7E2 0,transparent 45%),
+      linear-gradient(135deg,#0E6E7E,#22AFC0 55%,#2E7D4F);}
+  .hero h1{font-size:clamp(2.6rem,1.6rem + 5vw,5rem);color:var(--sol);text-shadow:0 4px 0 rgba(0,0,0,.18);max-width:14ch;margin-bottom:1.25rem}
+  .hero p{font-size:clamp(1.05rem,1rem + .5vw,1.35rem);max-width:52ch;margin-bottom:2rem;opacity:.95}
+  .hero-ctas{display:flex;flex-wrap:wrap;gap:1rem;margin-bottom:2.5rem}
+  .stats{display:flex;flex-wrap:wrap;gap:1rem 2.5rem}
+  .stats strong{display:block;font-family:'Luckiest Guy',cursive;font-size:2rem;color:var(--sol);font-weight:400;line-height:1}
+  .stats small{opacity:.85}
+  .onda{position:absolute;bottom:-1px;left:0;width:100%;height:auto;color:var(--areia)}
+
+  /* ===== Benefícios ===== */
+  .grid{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+  .beneficio{background:#fff;border-radius:var(--raio);padding:1.75rem;box-shadow:var(--sombra);border-top:5px solid var(--mar)}
+  .beneficio .ico{font-size:2rem;margin-bottom:.5rem}
+  .beneficio h3{font-size:1.15rem;color:var(--fundo);margin-bottom:.35rem}
+
+  /* ===== Passeios ===== */
+  #passeios{background:var(--mar-claro)}
+  .passeio{background:#fff;border-radius:var(--raio);overflow:hidden;box-shadow:var(--sombra);display:flex;flex-direction:column}
+  .passeio .foto{aspect-ratio:4/3;display:flex;align-items:flex-end;padding:1rem;color:#fff;
+    background:linear-gradient(135deg,var(--c1,#0E6E7E),var(--c2,#22AFC0))}
+  /* Para usar foto real em um card: style="--foto:url('fotos/quadriciclo.jpg')" e troque o background abaixo */
+  .passeio .foto .display{font-size:1.7rem;color:var(--sol);text-shadow:0 2px 0 rgba(0,0,0,.25)}
+  .passeio .corpo{padding:1.4rem;display:flex;flex-direction:column;gap:.9rem;flex:1}
+  .passeio .corpo p{font-size:.97rem;opacity:.85;flex:1}
+  .passeio .btn{align-self:flex-start;padding:.75rem 1.2rem;font-size:.95rem}
+  .destaque{grid-column:1/-1;display:grid;grid-template-columns:1.1fr 1fr}
+  .destaque .foto{aspect-ratio:auto;min-height:320px}
+  .destaque .foto .display{font-size:clamp(2rem,1.5rem + 2vw,3rem)}
+  .selo{background:var(--sol);color:var(--fundo);font-weight:800;padding:.3rem .7rem;border-radius:8px;font-size:.8rem;align-self:flex-start}
+  @media (max-width:760px){.destaque{grid-template-columns:1fr}.destaque .foto{min-height:220px}}
+
+  /* ===== Como funciona ===== */
+  .passos{counter-reset:p;display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+  .passo{position:relative;padding:1.75rem 1.5rem 1.5rem 1.5rem;background:#fff;border-radius:var(--raio);box-shadow:var(--sombra)}
+  .passo::before{counter-increment:p;content:counter(p);font-family:'Luckiest Guy',cursive;font-size:2.4rem;color:var(--mar);display:block;line-height:1;margin-bottom:.4rem}
+  .passo h3{color:var(--fundo);margin-bottom:.3rem}
+
+  /* ===== Prova social ===== */
+  #prova{background:var(--fundo);color:#fff}
+  #prova h2{color:var(--sol)}
+  .numeros{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));margin-bottom:2.5rem}
+  .numero{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);border-radius:var(--raio);padding:1.5rem;text-align:center}
+  .numero strong{font-family:'Luckiest Guy',cursive;font-weight:400;font-size:2.6rem;color:var(--sol);display:block;line-height:1.1}
+  .chips{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:2rem}
+  .chip{border:1px solid var(--mar);color:var(--mar-claro);border-radius:999px;padding:.4rem .9rem;font-weight:600;font-size:.9rem}
+  .motivos{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));margin-bottom:2.5rem}
+  .motivo{background:var(--mar);color:var(--fundo);border-radius:var(--raio);padding:1.4rem;font-weight:800}
+  .motivo span{display:block;font-family:'Luckiest Guy',cursive;font-weight:400;font-size:1.6rem;color:#fff}
+
+  /* ===== FAQ ===== */
+  .faq{max-width:800px}
+  details{background:#fff;border-radius:16px;box-shadow:var(--sombra);margin-bottom:.9rem;overflow:hidden}
+  summary{cursor:pointer;list-style:none;padding:1.2rem 1.4rem;font-weight:800;color:var(--fundo);display:flex;justify-content:space-between;gap:1rem;align-items:center;min-height:48px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:'+';font-size:1.6rem;color:var(--mar);transition:transform .2s}
+  details[open] summary::after{transform:rotate(45deg)}
+  summary:focus-visible{outline:3px solid var(--mar);outline-offset:-3px}
+  details p{padding:0 1.4rem 1.3rem;opacity:.85}
+
+  /* ===== CTA final ===== */
+  .cta-final{text-align:center;color:#fff;background:linear-gradient(135deg,#0E6E7E,var(--mar));border-radius:28px;padding:clamp(2.5rem,6vw,4rem) 1.5rem}
+  .cta-final h2{color:var(--sol)}
+  .cta-final p{max-width:50ch;margin:0 auto 2rem;opacity:.95}
+  .cta-final .hero-ctas{justify-content:center;margin-bottom:0}
+
+  footer{background:var(--fundo);color:#fff;padding-block:2.5rem;text-align:center;font-size:.9rem}
+  footer a{color:var(--sol)}
+
+  /* ===== Botão flutuante ===== */
+  .flutuante{position:fixed;right:1rem;bottom:1rem;z-index:60;width:60px;height:60px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.25);transition:transform .2s}
+  .flutuante:hover{transform:scale(1.08)}
+  .flutuante svg{width:32px;height:32px;fill:#fff}
+
+  /* ===== Animação de entrada ao rolar ===== */
+  .revelar{opacity:0;transform:translateY(24px);transition:opacity .6s ease, transform .6s ease}
+  .revelar.visivel{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .revelar{opacity:1;transform:none;transition:none}
+    .btn,.flutuante{transition:none}
+  }
+</style>
+</head>
+<body>
+
+<!-- Ícone do WhatsApp reutilizado em vários botões -->
+<svg style="display:none" aria-hidden="true">
+  <symbol id="whats" viewBox="0 0 24 24"><path fill="currentColor" d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></symbol>
+</svg>
+
+<header>
+  <nav class="wrap nav" aria-label="Principal">
+    <a href="#topo" class="logo">🦀 Raízes de <span>Garapuá</span></a>
+    <ul>
+      <li><a href="#passeios">Passeios</a></li>
+      <li><a href="#como">Como funciona</a></li>
+      <li><a href="#prova">Clientes</a></li>
+      <li><a href="#faq">Dúvidas</a></li>
+    </ul>
+    <a class="btn btn-whats js-whats" data-msg="Olá! Vim pelo site e quero saber sobre os passeios." href="#">
+      <svg><use href="#whats"/></svg>Reservar
+    </a>
+  </nav>
+</header>
+
+<main id="topo">
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="wrap">
+      <span class="tag">Morro de São Paulo · Garapuá · Bahia</span>
+      <h1 class="display">O manguezal de águas cristalinas que só a gente mostra</h1>
+      <p>Somos os pioneiros do Passeio do Manguezal de Águas Cristalinas. Quadriciclo, buggy, 4x4, lancha, jet ski e canoa havaiana com quem nasceu e cresceu por aqui.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-whats js-whats" data-msg="Olá! Quero reservar o Passeio do Manguezal de Águas Cristalinas." href="#">
+          <svg><use href="#whats"/></svg>Quero reservar meu passeio
+        </a>
+        <a class="btn btn-ghost" href="#passeios">Ver todos os passeios</a>
+      </div>
+      <div class="stats">
+        <div><strong>24,8 mil</strong><small>seguidores no Instagram</small></div>
+        <div><strong>500+</strong><small>posts de passeios reais</small></div>
+        <div><strong>✔</strong><small>perfil verificado</small></div>
+      </div>
+    </div>
+    <svg class="onda" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0 64c120 32 240 48 360 37s240-53 360-58 240 27 360 43 240 11 360-5v39H0z"/></svg>
+  </section>
+
+  <!-- ===== BENEFÍCIOS ===== -->
+  <section id="beneficios">
+    <div class="wrap">
+      <span class="tag">Por que a Raízes</span>
+      <h2 class="display revelar">Passeio com raiz, não roteiro de catálogo</h2>
+      <p class="lead revelar">A gente criou o passeio do manguezal e conhece cada trilha, maré e praia do arquipélago de Tinharé. Você só precisa chegar.</p>
+      <div class="grid">
+        <article class="beneficio revelar"><div class="ico">🦀</div><h3>Pioneiros do manguezal</h3><p>Criamos o passeio no manguezal de águas cristalinas. Ninguém conhece esse caminho como a gente.</p></article>
+        <article class="beneficio revelar"><div class="ico">🌊</div><h3>Guiados pela maré</h3><p>Acompanhamos a tábua de maré para levar você na hora certa de cada lugar.</p></article>
+        <article class="beneficio revelar"><div class="ico">⏱️</div><h3>Do rápido ao dia inteiro</h3><p>Tem opção curta para encaixar na programação e expedição completa para quem quer explorar.</p></article>
+        <article class="beneficio revelar"><div class="ico">🇬🇧</div><h3>English guide</h3><p>Atendemos turistas estrangeiros. Tell us you speak English and we'll handle the rest.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PASSEIOS ===== -->
+  <section id="passeios">
+    <div class="wrap">
+      <span class="tag">Passeios</span>
+      <h2 class="display revelar">Escolha sua aventura na ilha</h2>
+      <p class="lead revelar">Toque em qualquer passeio e receba o roteiro completo direto no WhatsApp.</p>
+      <div class="grid">
+
+        <article class="passeio destaque revelar">
+          <div class="foto" style="--c1:#1F6B4A;--c2:#22AFC0"><span class="display">Expedição Manguezal</span></div>
+          <div class="corpo">
+            <span class="selo">⭐ O mais procurado</span>
+            <h3>Manguezal de Águas Cristalinas</h3>
+            <p>Saída de Morro de São Paulo rumo a Garapuá para entrar num dos cenários naturais mais surpreendentes da região: mangue com água transparente, caranguejos e muito verde. Uma experiência criada por nós.</p>
+            <a class="btn btn-whats js-whats" data-msg="Olá! Quero o roteiro da Expedição Manguezal de Águas Cristalinas." href="#"><svg><use href="#whats"/></svg>Quero o roteiro</a>
+          </div>
+        </article>
+
+        <article class="passeio revelar">
+          <div class="foto" style="--c1:#B5651D;--c2:#F2A541"><span class="display">Quadriciclo</span></div>
+          <div class="corpo"><h3>Quadriciclo até Garapuá</h3><p>Natureza e adrenalina pelas trilhas até uma das praias mais charmosas de Tinharé. A trilha muda com a estação, e cada época tem seu cenário.</p>
+          <a class="btn btn-dark js-whats" data-msg="Olá! Quero o roteiro do passeio de QUADRICICLO para Garapuá." href="#"><svg><use href="#whats"/></svg>Ver roteiro</a></div>
+        </article>
+
+        <article class="passeio revelar">
+          <div class="foto" style="--c1:#7A4E2D;--c2:#C9A36B"><span class="display">Pratigi Privativo</span></div>
+          <div class="corpo"><h3>Praia de Pratigi de quadriciclo</h3><p>Passeio privativo por trilhas até Pratigi, saindo de Morro de São Paulo. Só você e quem você escolher.</p>
+          <a class="btn btn-dark js-whats" data-msg="Olá! Quero saber do passeio privativo de quadriciclo até Pratigi." href="#"><svg><use href="#whats"/></svg>Ver roteiro</a></div>
+        </article>
+
+        <article class="passeio revelar">
+          <div class="foto" style="--c1:#3D4B2F;--c2:#8A9A5B"><span class="display">Buggy e 4x4</span></div>
+          <div class="corpo"><h3>Buggy ou 4x4</h3><p>Conforto para a família e os amigos conhecerem as praias da região sem pressa.</p>
+          <a class="btn btn-dark js-whats" data-msg="Olá! Quero saber dos passeios de buggy e 4x4." href="#"><svg><use href="#whats"/></svg>Ver roteiro</a></div>
+        </article>
+
+        <article class="passeio revelar">
+          <div class="foto" style="--c1:#0B3550;--c2:#22AFC0"><span class="display">Volta à Ilha</span></div>
+          <div class="corpo"><h3>Volta à ilha de lancha</h3><p>O arquipélago visto do mar, com paradas nas águas mais bonitas da ilha.</p>
+          <a class="btn btn-dark js-whats" data-msg="Olá! Quero saber da Volta à Ilha de lancha." href="#"><svg><use href="#whats"/></svg>Ver roteiro</a></div>
+        </article>
+
+        <article class="passeio revelar">
+          <div class="foto" style="--c1:#0E6E7E;--c2:#5AD7E2"><span class="display">Jet Ski</span></div>
+          <div class="corpo"><h3>Roteiro de jet ski</h3><p>As águas de Morro por uma perspectiva completamente diferente. Ótimo para quem tem pouco tempo.</p>
+          <a class="btn btn-dark js-whats" data-msg="Olá! Quero saber do roteiro de jet ski." href="#"><svg><use href="#whats"/></svg>Ver roteiro</a></div>
+        </article>
+
+        <article class="passeio revelar">
+          <div class="foto" style="--c1:#1B4F8A;--c2:#22AFC0"><span class="display">Canoa Havaiana</span></div>
+          <div class="corpo"><h3>Expedição de canoa havaiana</h3><p>Explore o litoral remando, com saídas de Morro de São Paulo ou da Gamboa.</p>
+          <a class="btn btn-dark js-whats" data-msg="Olá! Quero saber da expedição de canoa havaiana." href="#"><svg><use href="#whats"/></svg>Ver roteiro</a></div>
+        </article>
+
+        <article class="passeio revelar">
+          <div class="foto" style="--c1:#333F48;--c2:#6C8EA4"><span class="display">Transfer e Aluguéis</span></div>
+          <div class="corpo"><h3>Transfers e aluguéis</h3><p>Chegue e circule pela ilha sem dor de cabeça. Fale com a gente sobre datas e horários.</p>
+          <a class="btn btn-dark js-whats" data-msg="Olá! Preciso de transfer / aluguel em Morro de São Paulo." href="#"><svg><use href="#whats"/></svg>Consultar</a></div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== COMO FUNCIONA ===== -->
+  <section id="como">
+    <div class="wrap">
+      <span class="tag">Simples assim</span>
+      <h2 class="display revelar">Reservar leva 2 minutos</h2>
+      <p class="lead revelar">Sem formulário, sem cadastro. É conversa direta com a equipe.</p>
+      <div class="passos">
+        <div class="passo revelar"><h3>Escolha o passeio</h3><p>Toque no botão do passeio que te chamou atenção.</p></div>
+        <div class="passo revelar"><h3>Receba o roteiro</h3><p>A gente manda tudo no WhatsApp: horário, duração e o melhor dia pela maré.</p></div>
+        <div class="passo revelar"><h3>É só curtir</h3><p>Saída do nosso receptivo em Morro de São Paulo. O resto a ilha se encarrega de mostrar.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROVA SOCIAL ===== -->
+  <section id="prova">
+    <div class="wrap">
+      <span class="tag">Quem já foi</span>
+      <h2 class="display revelar">Uma comunidade de quase 25 mil viajantes</h2>
+      <p class="lead revelar">Nossos clientes marcam a gente toda semana. Veja os passeios reais nos destaques do Instagram.</p>
+      <div class="numeros">
+        <div class="numero revelar"><strong>24,8 mil</strong>seguidores acompanhando</div>
+        <div class="numero revelar"><strong>500+</strong>publicações de passeios</div>
+        <div class="numero revelar"><strong>1º</strong>a criar o passeio do manguezal</div>
+      </div>
+      <h3 class="revelar" style="margin-bottom:1rem;color:var(--sol)">3 motivos para conhecer Garapuá</h3>
+      <div class="motivos">
+        <div class="motivo revelar"><span>Boa comida</span>comida da região e frutas da época, como o caju</div>
+        <div class="motivo revelar"><span>Passeios incríveis</span>mangue, trilhas e mar no mesmo dia</div>
+        <div class="motivo revelar"><span>Praia de tirar o fôlego</span>águas calmas para família e amigos</div>
+      </div>
+      <!-- Depoimentos: cole aqui prints ou textos REAIS de clientes (com autorização) -->
+      <div class="chips">
+        <span class="chip">Clientes</span><span class="chip">Equipe</span><span class="chip">Expedição Manguezal</span><span class="chip">Tábua de maré</span><span class="chip">English Guide</span>
+      </div>
+      <a class="btn btn-ghost" href="https://www.instagram.com/raizesdegarapua/" target="_blank" rel="noopener">Ver clientes no Instagram →</a>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section id="faq">
+    <div class="wrap faq">
+      <span class="tag">Dúvidas</span>
+      <h2 class="display revelar">Perguntas frequentes</h2>
+      <details><summary>De onde saem os passeios?</summary><p>Do nosso receptivo em Morro de São Paulo. Para a canoa havaiana também há saídas pela Gamboa.</p></details>
+      <details><summary>Por que a maré importa?</summary><p>No manguezal e nas praias, a maré muda tudo: a cor da água, as piscinas naturais e o acesso. Por isso consultamos a tábua de maré para indicar o melhor horário.</p></details>
+      <details><summary>A trilha de quadriciclo é sempre igual?</summary><p>Não. Ela muda conforme o clima e a época do ano. Nem sempre há as mesmas poças de água, mas cada período tem um cenário diferente para aproveitar.</p></details>
+      <details><summary>Tenho pouco tempo. Tem passeio curto?</summary><p>Tem. Jet ski e outros roteiros de menor duração encaixam bem em dias de programação cheia, como na semana do Festival de Verão.</p></details>
+      <details><summary>Fazem passeio privativo?</summary><p>Sim. O passeio de quadriciclo até Pratigi, por exemplo, é privativo. Consulte os outros pelo WhatsApp.</p></details>
+      <details><summary>Do you have English-speaking service?</summary><p>Yes! Send us a message on WhatsApp in English and we'll help you choose the best tour.</p></details>
+      <details><summary>Como faço para reservar?</summary><p>Toque em qualquer botão verde da página. Você cai direto no nosso WhatsApp com a mensagem pronta.</p></details>
+    </div>
+  </section>
+
+  <!-- ===== CTA FINAL ===== -->
+  <section>
+    <div class="wrap">
+      <div class="cta-final revelar">
+        <h2 class="display">Só vem!</h2>
+        <p>Se alguém te pedir uma dica de Morro de São Paulo, a nossa é essa. Garanta sua data antes que a maré boa passe.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-whats js-whats" data-msg="Olá! Quero montar meu roteiro em Morro de São Paulo / Garapuá." href="#"><svg><use href="#whats"/></svg>Falar no WhatsApp</a>
+          <a class="btn btn-ghost" href="https://ig.me/m/raizesdegarapua" target="_blank" rel="noopener">Chamar no Direct</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Raízes de Garapuá</strong> · Turismo em Morro de São Paulo e Garapuá · Cairu, Bahia</p>
+    <p><a href="https://www.instagram.com/raizesdegarapua/" target="_blank" rel="noopener">@raizesdegarapua</a></p>
+  </div>
+</footer>
+
+<a class="flutuante js-whats" data-msg="Olá! Vim pelo site e quero saber sobre os passeios." href="#" aria-label="Falar no WhatsApp"><svg><use href="#whats"/></svg></a>
+
+<script>
+  // ⚠️ TROQUE pelo WhatsApp da Raízes (55 + DDD + número, só dígitos)
+  const WHATSAPP = '5575999999999';
+
+  // Monta o link de cada botão com a mensagem certa
+  document.querySelectorAll('.js-whats').forEach(function (botao) {
+    const mensagem = botao.dataset.msg || 'Olá!';
+    botao.href = 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(mensagem);
+    botao.target = '_blank';
+    botao.rel = 'noopener';
+  });
+
+  // Faz os blocos aparecerem suavemente quando entram na tela
+  const observador = new IntersectionObserver(function (itens) {
+    itens.forEach(function (item) {
+      if (item.isIntersecting) {
+        item.target.classList.add('visivel');
+        observador.unobserve(item.target);
+      }
+    });
+  }, { threshold: 0.15 });
+  document.querySelectorAll('.revelar').forEach(function (el) { observador.observe(el); });
+</script>
+</body>
+</html>
