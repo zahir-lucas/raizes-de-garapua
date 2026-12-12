@@ -52,7 +52,7 @@
     --rapido:.15s; --base:.25s; --lento:.6s; --suave:cubic-bezier(.2,.7,.2,1);
   }
   *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
+  html{scroll-behavior:smooth;scroll-padding-top:110px}
   body{font-family:'Nunito',system-ui,sans-serif;color:var(--texto);background:var(--areia);line-height:1.6;font-size:clamp(1rem,.95rem + .25vw,1.125rem)}
   img{max-width:100%;display:block}
   a{color:inherit}
@@ -280,7 +280,9 @@
   .numero{background:rgb(255 255 255 / .07);border:1px solid rgb(255 255 255 / .15);border-radius:var(--r-md);padding:var(--e-6);text-align:center}
   .numero strong{font-family:var(--fonte-titulo);font-weight:400;font-size:2.6rem;color:var(--sol);display:block;line-height:1.1}
   .chips{display:flex;flex-wrap:wrap;gap:var(--e-2);margin-bottom:var(--e-8)}
-  .chip{border:1px solid var(--mar);color:var(--mar-claro);border-radius:var(--r-full);padding:var(--e-2) var(--e-4);font-weight:600;font-size:var(--t-sm)}
+  .chip{display:inline-flex;align-items:center;min-height:44px;border:1px solid var(--mar);color:var(--mar-claro);border-radius:var(--r-full);padding:var(--e-2) var(--e-4);font-weight:600;font-size:var(--t-sm);text-decoration:none;transition:background-color var(--base),color var(--base),transform var(--rapido) var(--suave);-webkit-tap-highlight-color:transparent}
+  .chip:active{transform:scale(.97)}
+  @media (hover:hover){.chip:hover{background:var(--mar);color:var(--fundo)}}
   .motivos{display:grid;gap:var(--e-4);grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));margin-bottom:var(--e-10)}
   .motivos-topo{max-width:62ch;margin-bottom:var(--e-5)}
   .motivos-topo h3{font-family:var(--fonte-titulo);font-weight:400;font-size:var(--d-sec);line-height:1.1;color:var(--sol);margin-bottom:var(--e-2);text-wrap:balance}
@@ -439,7 +441,7 @@
       <p class="lead revelar">Toque em qualquer passeio e receba o roteiro completo direto no WhatsApp.</p>
       <div class="grid">
 
-        <article class="passeio destaque revelar">
+        <article class="passeio destaque revelar" id="expedicao">
           <div class="foto foto-video" style="--c1:#1F6B4A;--c2:#22AFC0">
             <video class="card-video" autoplay muted loop playsinline preload="metadata" poster="midia/expedicao-manguezal-poster.jpg" aria-hidden="true">
               <source src="midia/expedicao-manguezal.mp4" type="video/mp4">
@@ -612,7 +614,7 @@
         <div class="numero revelar"><strong>1º</strong>a criar o passeio do manguezal</div>
       </div>
       <!-- Carrossel de fotos reais: clientes, passeios e culinária -->
-      <div class="galeria revelar" aria-label="Fotos de clientes, passeios e culinária">
+      <div class="galeria revelar" id="galeria" aria-label="Fotos de clientes, passeios e culinária">
         <div class="galeria-trilho">
           <ul><li><img src="midia/galeria/01.jpg" alt="Grupo de clientes na lancha em frente a uma praia de coqueiros" width="220" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/02.jpg" alt="Grupo de clientes no píer ao pôr do sol" width="165" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/03.jpg" alt="Casal de caiaque no manguezal de águas cristalinas" width="165" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/04.jpg" alt="Casal na praia ao lado da lancha Raízes de Garapuá" width="165" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/05.jpg" alt="Cliente sentada no quadriciclo na praia" width="165" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/06.jpg" alt="Cliente pedalando a bicicleta aquática em frente à praia" width="203" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/07.jpg" alt="Família ao lado do jipe na areia" width="175" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/08.jpg" alt="Dois clientes de bicicleta aquática perto do farol" width="203" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/09.jpg" alt="Taça de espumante com o mar azul ao fundo" width="176" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/10.jpg" alt="Dois clientes no quadriciclo na trilha alagada" width="165" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/11.jpg" alt="Cliente segurando um siri no manguezal" width="165" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/12.jpg" alt="Mãos mostrando a lama do mangue e a areia" width="165" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/13.jpg" alt="Moqueca de frutos do mar" width="220" height="220" loading="lazy" decoding="async"></li></ul>
           <ul aria-hidden="true"><li><img src="midia/galeria/01.jpg" alt="" width="220" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/02.jpg" alt="" width="165" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/03.jpg" alt="" width="165" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/04.jpg" alt="" width="165" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/05.jpg" alt="" width="165" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/06.jpg" alt="" width="203" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/07.jpg" alt="" width="175" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/08.jpg" alt="" width="203" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/09.jpg" alt="" width="176" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/10.jpg" alt="" width="165" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/11.jpg" alt="" width="165" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/12.jpg" alt="" width="165" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/13.jpg" alt="" width="220" height="220" loading="lazy" decoding="async"></li></ul>
@@ -628,9 +630,13 @@
         <div class="motivo revelar"><span>Água que parece piscina</span><p>Mar calmo e transparente, coqueiral até a areia e espaço de sobra para as crianças. Daquelas praias que fazem a família inteira pedir só mais uma hora.</p></div>
       </div>
       <!-- Depoimentos: cole aqui prints ou textos REAIS de clientes (com autorização) -->
-      <div class="chips">
-        <span class="chip">Clientes</span><span class="chip">Equipe</span><span class="chip">Expedição Manguezal</span><span class="chip">Tábua de maré</span><span class="chip">English Guide</span>
-      </div>
+      <!-- Atalhos: cada botão leva para uma parte da página -->
+      <nav class="chips" aria-label="Atalhos">
+        <a class="chip" href="#galeria">Clientes</a>
+        <a class="chip" href="#beneficios">Equipe</a>
+        <a class="chip" href="#expedicao">Expedição Manguezal</a>
+        <a class="chip" href="#mare">Tábua de maré</a>
+      </nav>
       <a class="btn btn-ghost" href="https://www.instagram.com/raizesdegarapua/" target="_blank" rel="noopener">Ver clientes no Instagram</a>
     </div>
   </section>
@@ -641,7 +647,7 @@
       <span class="tag">Dúvidas</span>
       <h2 class="display revelar">Perguntas frequentes</h2>
       <details><summary>De onde saem os passeios?</summary><p>Do nosso receptivo em Morro de São Paulo. Para a canoa havaiana também há saídas pela Gamboa.</p></details>
-      <details><summary>Por que a maré importa?</summary><p>No manguezal e nas praias, a maré muda tudo: a cor da água, as piscinas naturais e o acesso. Por isso consultamos a tábua de maré para indicar o melhor horário.</p></details>
+      <details id="mare"><summary>Por que a maré importa?</summary><p>No manguezal e nas praias, a maré muda tudo: a cor da água, as piscinas naturais e o acesso. Por isso consultamos a tábua de maré para indicar o melhor horário.</p></details>
       <details><summary>A trilha de quadriciclo é sempre igual?</summary><p>Não. Ela muda conforme o clima e a época do ano. Nem sempre há as mesmas poças de água, mas cada período tem um cenário diferente para aproveitar.</p></details>
       <details><summary>Tenho pouco tempo. Tem passeio curto?</summary><p>Tem. Jet ski e outros roteiros de menor duração encaixam bem em dias de programação cheia, como na semana do Festival de Verão.</p></details>
       <details><summary>Fazem passeio privativo?</summary><p>Sim. O passeio de quadriciclo até Pratigi, por exemplo, é privativo. Consulte os outros pelo WhatsApp.</p></details>
@@ -707,6 +713,11 @@
     });
   }
   montarLinks();
+
+  // Botão "Tábua de maré": abre a pergunta sobre a maré no FAQ
+  document.querySelectorAll('a[href="#mare"]').forEach(function (a) {
+    a.addEventListener('click', function () { document.getElementById('mare').open = true; });
+  });
 
   // Faz os blocos aparecerem suavemente quando entram na tela
   const observador = new IntersectionObserver(function (itens) {
