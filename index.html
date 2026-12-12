@@ -10,8 +10,11 @@
 <link rel="icon" type="image/png" href="midia/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
+  /* Fonte dos títulos: Amatic SC Bold (hospedada junto com o site).
+     size-adjust aumenta tudo em 125% porque ela é mais estreita e fina que a anterior */
+  @font-face{font-family:'Titulo';src:url('midia/fontes/amatic-sc-700.woff2') format('woff2');font-weight:100 900;font-display:swap;size-adjust:125%}
   /* ===== Paleta tirada do perfil: turquesa do mar, amarelo dos títulos, azul profundo ===== */
   :root{
     --mar:#22AFC0;        /* turquesa dos destaques */
@@ -23,6 +26,7 @@
     --texto:#14323F;
     --raio:20px;
     --sombra:0 10px 30px rgba(11,53,80,.15);
+    --fonte-titulo:'Titulo','Amatic SC','Arial Narrow',sans-serif;
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
@@ -30,7 +34,7 @@
   img{max-width:100%;display:block}
   a{color:inherit}
   .wrap{width:min(1120px,100% - 2.5rem);margin-inline:auto}
-  .display{font-family:'Luckiest Guy',cursive;letter-spacing:.5px;line-height:1.05;font-weight:400}
+  .display{font-family:var(--fonte-titulo);letter-spacing:.5px;line-height:1;font-weight:400}
   section{padding-block:clamp(3.5rem,8vw,6.5rem)}
   h2.display{font-size:clamp(2rem,1.4rem + 3vw,3.25rem);color:var(--fundo);margin-bottom:.75rem}
   .lead{max-width:60ch;opacity:.85;margin-bottom:2.5rem}
@@ -48,7 +52,7 @@
   /* ===== Topo ===== */
   header{position:sticky;top:0;z-index:50;background:rgba(11,53,80,.92);backdrop-filter:blur(8px)}
   .nav{display:flex;align-items:center;justify-content:space-between;padding-block:.8rem}
-  .logo{font-family:'Luckiest Guy',cursive;color:#fff;font-size:1.4rem;text-decoration:none;display:flex;align-items:center;gap:.5rem}
+  .logo{font-family:var(--fonte-titulo);color:#fff;font-size:1.4rem;text-decoration:none;display:flex;align-items:center;gap:.5rem}
   .logo-txt span{color:var(--sol)}
   .logo-txt{white-space:nowrap}
   .logo img{width:44px;height:44px;border-radius:50%;flex-shrink:0;box-shadow:0 0 0 2px rgba(255,255,255,.85)}
@@ -80,7 +84,7 @@
   }
   /* Celular: 3 linhas fixas; a fonte acompanha a largura da tela para "Águas Cristalinas que" caber inteira */
   @media (max-width:600px){
-    .hero h1{font-size:calc(8.7vw - 4px)!important;max-width:none}
+    .hero h1{font-size:calc(12vw - 6px)!important;max-width:none}
     .hero h1 .linha{display:block;white-space:nowrap}
     .hero h1 .quebra{display:none}
   }
@@ -88,7 +92,7 @@
   .hero p{font-size:clamp(1.05rem,1rem + .5vw,1.35rem);max-width:52ch;margin-bottom:2rem;opacity:.95}
   .hero-ctas{display:flex;flex-wrap:wrap;gap:1rem;margin-bottom:2.5rem}
   .stats{display:flex;flex-wrap:wrap;gap:1rem 2.5rem}
-  .stats strong{display:block;font-family:'Luckiest Guy',cursive;font-size:2rem;color:var(--sol);font-weight:400;line-height:1}
+  .stats strong{display:block;font-family:var(--fonte-titulo);font-size:2rem;color:var(--sol);font-weight:400;line-height:1}
   .stats small{opacity:.85}
   .onda{position:absolute;bottom:-1px;left:0;width:100%;height:auto;color:var(--areia)}
 
@@ -167,7 +171,7 @@
   #como .lead{margin-bottom:1.5rem}
   .passos{counter-reset:p;display:grid;gap:.9rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
   .passo{position:relative;padding:1.2rem 1.3rem;background:#fff;border-radius:var(--raio);box-shadow:var(--sombra)}
-  .passo::before{counter-increment:p;content:counter(p);font-family:'Luckiest Guy',cursive;font-size:2rem;color:var(--mar);display:block;line-height:1;margin-bottom:.3rem}
+  .passo::before{counter-increment:p;content:counter(p);font-family:var(--fonte-titulo);font-size:2rem;color:var(--mar);display:block;line-height:1;margin-bottom:.3rem}
   @media (max-width:600px){
     .passo{display:grid;grid-template-columns:1.7rem 1fr;column-gap:.8rem;align-items:start;padding:1rem 1.1rem}
     .passo::before{grid-row:span 2;margin:0;font-size:2.2rem}
@@ -179,7 +183,7 @@
   .faixa-trilho{display:flex;width:max-content;animation:rolar 28s linear infinite}
   .faixa:hover .faixa-trilho{animation-play-state:paused}
   .faixa ul{display:flex;list-style:none;flex-shrink:0}
-  .faixa li{display:flex;align-items:center;gap:1rem;padding-right:1rem;font-family:'Luckiest Guy',cursive;font-size:clamp(1rem,.9rem + .6vw,1.35rem);line-height:1;white-space:nowrap}
+  .faixa li{display:flex;align-items:center;gap:1rem;padding-right:1rem;font-family:var(--fonte-titulo);font-size:clamp(1rem,.9rem + .6vw,1.35rem);line-height:1;white-space:nowrap}
   .faixa li svg{width:.8em;height:.8em;color:var(--mar)}
   @keyframes rolar{to{transform:translateX(-50%)}}
   @media (prefers-reduced-motion:reduce){
@@ -206,17 +210,17 @@
   #prova h2{color:var(--sol)}
   .numeros{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));margin-bottom:2.5rem}
   .numero{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);border-radius:var(--raio);padding:1.5rem;text-align:center}
-  .numero strong{font-family:'Luckiest Guy',cursive;font-weight:400;font-size:2.6rem;color:var(--sol);display:block;line-height:1.1}
+  .numero strong{font-family:var(--fonte-titulo);font-weight:400;font-size:2.6rem;color:var(--sol);display:block;line-height:1.1}
   .chips{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:2rem}
   .chip{border:1px solid var(--mar);color:var(--mar-claro);border-radius:999px;padding:.4rem .9rem;font-weight:600;font-size:.9rem}
   .motivos{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));margin-bottom:2.5rem}
   .motivos-topo{max-width:62ch;margin-bottom:1.25rem}
-  .motivos-topo h3{font-family:'Luckiest Guy',cursive;font-weight:400;font-size:clamp(1.6rem,1.2rem + 1.6vw,2.3rem);line-height:1.1;color:var(--sol);margin-bottom:.5rem;text-wrap:balance}
+  .motivos-topo h3{font-family:var(--fonte-titulo);font-weight:400;font-size:clamp(1.6rem,1.2rem + 1.6vw,2.3rem);line-height:1.1;color:var(--sol);margin-bottom:.5rem;text-wrap:balance}
   .motivos-topo p{opacity:.9}
   .motivos-topo .seta{display:inline-block;color:var(--sol);font-weight:800;margin-right:.25rem;animation:apontar 1.6s ease-in-out infinite}
   @keyframes apontar{50%{transform:translateY(-4px)}}
   .motivo{background:var(--mar);color:var(--fundo);border-radius:var(--raio);padding:1.4rem;display:flex;flex-direction:column;gap:.5rem}
-  .motivo span{display:block;font-family:'Luckiest Guy',cursive;font-weight:400;font-size:1.6rem;line-height:1.1;color:#fff}
+  .motivo span{display:block;font-family:var(--fonte-titulo);font-weight:400;font-size:1.6rem;line-height:1.1;color:#fff}
   .motivo p{font-weight:600;line-height:1.5}
   @media (prefers-reduced-motion:reduce){.motivos-topo .seta{animation:none}}
 
@@ -279,6 +283,8 @@
     .revelar{opacity:1;transform:none;transition:none}
     .btn,.flutuante{transition:none}
   }
+  /* Sombra mais forte nos títulos sobre foto/vídeo (a fonte nova é mais fina) */
+  .hero h1,.passeio .foto .display,.rota .topo .display{text-shadow:0 2px 8px rgba(0,0,0,.45),0 1px 0 rgba(0,0,0,.3)}
 </style>
 </head>
 <body>
