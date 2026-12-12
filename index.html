@@ -7,6 +7,7 @@
 <meta name="claude:search" content="Landing page de uma agência de passeios em Morro de São Paulo e Garapuá, com vídeo do manguezal em loop no topo. O visitante conhece os passeios, tira dúvidas no FAQ e reserva pelo WhatsApp. Visual turquesa, amarelo e azul profundo, estilo site de turismo de praia.">
 
 <meta name="description" content="Pioneiros do Passeio do Manguezal de Águas Cristalinas. Quadriciclo, buggy, 4x4, lancha, jet ski e canoa havaiana em Morro de São Paulo e Garapuá.">
+<link rel="icon" type="image/png" href="midia/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
@@ -48,13 +49,16 @@
   header{position:sticky;top:0;z-index:50;background:rgba(11,53,80,.92);backdrop-filter:blur(8px)}
   .nav{display:flex;align-items:center;justify-content:space-between;padding-block:.8rem}
   .logo{font-family:'Luckiest Guy',cursive;color:#fff;font-size:1.4rem;text-decoration:none;display:flex;align-items:center;gap:.5rem}
-  .logo span{color:var(--sol)}
+  .logo-txt span{color:var(--sol)}
+  .logo-txt{white-space:nowrap}
+  .logo img{width:44px;height:44px;border-radius:50%;flex-shrink:0;box-shadow:0 0 0 2px rgba(255,255,255,.85)}
   .nav ul{display:flex;gap:1.5rem;list-style:none}
   .nav ul a{color:#fff;text-decoration:none;font-weight:600;opacity:.85}
   .nav ul a:hover{opacity:1;color:var(--sol)}
   .nav .btn{padding:.6rem 1.1rem;font-size:.9rem}
   @media (max-width:820px){.nav ul{display:none}}
-  @media (max-width:380px){.logo{font-size:1.15rem}.nav .btn{padding:.6rem .9rem}}
+  @media (max-width:480px){.logo-txt{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}}
+  @media (max-width:380px){.logo{font-size:1.15rem}.logo img{width:40px;height:40px}.nav .btn{padding:.6rem .9rem}}
 
   /* ===== Hero ===== */
   .hero{position:relative;color:#fff;padding-block:clamp(4rem,10vw,8rem) clamp(6rem,12vw,9rem);overflow:hidden;
@@ -224,7 +228,7 @@
 
 <header>
   <nav class="wrap nav" aria-label="Principal">
-    <a href="#topo" class="logo">🦀 Raízes de <span>Garapuá</span></a>
+    <a href="#topo" class="logo"><img src="midia/logo.png" alt="" width="44" height="44"><span class="logo-txt">Raízes de <span>Garapuá</span></span></a>
     <ul>
       <li><a href="#passeios">Passeios</a></li>
       <li><a href="#chegar">Como chegar</a></li>
