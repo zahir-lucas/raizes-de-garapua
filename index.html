@@ -173,6 +173,19 @@
     .faixa ul[aria-hidden]{display:none}
   }
 
+  /* ===== Carrossel de fotos (prova social) ===== */
+  .galeria{overflow:hidden;margin:0 calc(50% - 50vw) 2.5rem;padding-block:.25rem;
+    -webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+  .galeria-trilho{display:flex;width:max-content;animation:rolar 70s linear infinite}
+  .galeria:hover .galeria-trilho{animation-play-state:paused}
+  .galeria ul{display:flex;gap:.75rem;padding-right:.75rem;list-style:none;flex-shrink:0}
+  .galeria img{height:clamp(150px,12vw + 90px,220px);width:auto;border-radius:14px;object-fit:cover;box-shadow:0 8px 20px rgba(0,0,0,.3);border:3px solid rgba(255,255,255,.9)}
+  @media (prefers-reduced-motion:reduce){
+    .galeria{overflow-x:auto;-webkit-mask-image:none;mask-image:none}
+    .galeria-trilho{animation:none}
+    .galeria ul[aria-hidden]{display:none}
+  }
+
   /* ===== Prova social ===== */
   #prova{background:var(--fundo);color:#fff}
   #prova h2{color:var(--sol)}
@@ -461,6 +474,13 @@
         <div class="numero revelar"><strong>24,8 mil</strong>seguidores acompanhando</div>
         <div class="numero revelar"><strong>500+</strong>publicações de passeios</div>
         <div class="numero revelar"><strong>1º</strong>a criar o passeio do manguezal</div>
+      </div>
+      <!-- Carrossel de fotos reais: clientes, passeios e culinária -->
+      <div class="galeria revelar" aria-label="Fotos de clientes, passeios e culinária">
+        <div class="galeria-trilho">
+          <ul><li><img src="midia/galeria/01.jpg" alt="Grupo de clientes na lancha em frente a uma praia de coqueiros" width="220" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/02.jpg" alt="Grupo de clientes no píer ao pôr do sol" width="165" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/03.jpg" alt="Casal de caiaque no manguezal de águas cristalinas" width="165" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/04.jpg" alt="Casal na praia ao lado da lancha Raízes de Garapuá" width="165" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/05.jpg" alt="Cliente sentada no quadriciclo na praia" width="165" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/06.jpg" alt="Cliente pedalando a bicicleta aquática em frente à praia" width="203" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/07.jpg" alt="Família ao lado do jipe na areia" width="175" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/08.jpg" alt="Dois clientes de bicicleta aquática perto do farol" width="203" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/09.jpg" alt="Taça de espumante com o mar azul ao fundo" width="176" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/10.jpg" alt="Dois clientes no quadriciclo na trilha alagada" width="165" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/11.jpg" alt="Cliente segurando um siri no manguezal" width="165" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/12.jpg" alt="Mãos mostrando a lama do mangue e a areia" width="165" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/13.jpg" alt="Moqueca de frutos do mar" width="220" height="220" loading="lazy" decoding="async"></li></ul>
+          <ul aria-hidden="true"><li><img src="midia/galeria/01.jpg" alt="" width="220" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/02.jpg" alt="" width="165" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/03.jpg" alt="" width="165" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/04.jpg" alt="" width="165" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/05.jpg" alt="" width="165" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/06.jpg" alt="" width="203" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/07.jpg" alt="" width="175" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/08.jpg" alt="" width="203" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/09.jpg" alt="" width="176" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/10.jpg" alt="" width="165" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/11.jpg" alt="" width="165" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/12.jpg" alt="" width="165" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/13.jpg" alt="" width="220" height="220" loading="lazy" decoding="async"></li></ul>
+        </div>
       </div>
       <h3 class="revelar" style="margin-bottom:1rem;color:var(--sol)">3 motivos para conhecer Garapuá</h3>
       <div class="motivos">
