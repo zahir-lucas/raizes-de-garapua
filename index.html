@@ -154,9 +154,16 @@
   .rota ul{margin-bottom:.4rem}
 
   /* ===== Como funciona ===== */
-  .passos{counter-reset:p;display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
-  .passo{position:relative;padding:1.75rem 1.5rem 1.5rem 1.5rem;background:#fff;border-radius:var(--raio);box-shadow:var(--sombra)}
-  .passo::before{counter-increment:p;content:counter(p);font-family:'Luckiest Guy',cursive;font-size:2.4rem;color:var(--mar);display:block;line-height:1;margin-bottom:.4rem}
+  #como{padding-block:clamp(2.25rem,4.5vw,3.75rem)}
+  #como h2{margin-bottom:.4rem}
+  #como .lead{margin-bottom:1.5rem}
+  .passos{counter-reset:p;display:grid;gap:.9rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+  .passo{position:relative;padding:1.2rem 1.3rem;background:#fff;border-radius:var(--raio);box-shadow:var(--sombra)}
+  .passo::before{counter-increment:p;content:counter(p);font-family:'Luckiest Guy',cursive;font-size:2rem;color:var(--mar);display:block;line-height:1;margin-bottom:.3rem}
+  @media (max-width:600px){
+    .passo{display:grid;grid-template-columns:1.7rem 1fr;column-gap:.8rem;align-items:start;padding:1rem 1.1rem}
+    .passo::before{grid-row:span 2;margin:0;font-size:2.2rem}
+  }
   .passo h3{color:var(--fundo);margin-bottom:.3rem}
 
   /* ===== Carrossel infinito (faixa de aluguéis) ===== */
