@@ -195,8 +195,15 @@
   .chips{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:2rem}
   .chip{border:1px solid var(--mar);color:var(--mar-claro);border-radius:999px;padding:.4rem .9rem;font-weight:600;font-size:.9rem}
   .motivos{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));margin-bottom:2.5rem}
-  .motivo{background:var(--mar);color:var(--fundo);border-radius:var(--raio);padding:1.4rem;font-weight:800}
-  .motivo span{display:block;font-family:'Luckiest Guy',cursive;font-weight:400;font-size:1.6rem;color:#fff}
+  .motivos-topo{max-width:62ch;margin-bottom:1.25rem}
+  .motivos-topo h3{font-family:'Luckiest Guy',cursive;font-weight:400;font-size:clamp(1.6rem,1.2rem + 1.6vw,2.3rem);line-height:1.1;color:var(--sol);margin-bottom:.5rem;text-wrap:balance}
+  .motivos-topo p{opacity:.9}
+  .motivos-topo .seta{display:inline-block;color:var(--sol);font-weight:800;margin-right:.25rem;animation:apontar 1.6s ease-in-out infinite}
+  @keyframes apontar{50%{transform:translateY(-4px)}}
+  .motivo{background:var(--mar);color:var(--fundo);border-radius:var(--raio);padding:1.4rem;display:flex;flex-direction:column;gap:.5rem}
+  .motivo span{display:block;font-family:'Luckiest Guy',cursive;font-weight:400;font-size:1.6rem;line-height:1.1;color:#fff}
+  .motivo p{font-weight:600;line-height:1.5}
+  @media (prefers-reduced-motion:reduce){.motivos-topo .seta{animation:none}}
 
   /* ===== FAQ ===== */
   .faq{max-width:800px}
@@ -482,11 +489,14 @@
           <ul aria-hidden="true"><li><img src="midia/galeria/01.jpg" alt="" width="220" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/02.jpg" alt="" width="165" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/03.jpg" alt="" width="165" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/04.jpg" alt="" width="165" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/05.jpg" alt="" width="165" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/06.jpg" alt="" width="203" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/07.jpg" alt="" width="175" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/08.jpg" alt="" width="203" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/09.jpg" alt="" width="176" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/10.jpg" alt="" width="165" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/11.jpg" alt="" width="165" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/12.jpg" alt="" width="165" height="220" loading="lazy" decoding="async"></li><li><img src="midia/galeria/13.jpg" alt="" width="220" height="220" loading="lazy" decoding="async"></li></ul>
         </div>
       </div>
-      <h3 class="revelar" style="margin-bottom:1rem;color:var(--sol)">3 motivos para conhecer Garapuá</h3>
+      <div class="motivos-topo">
+        <h3 class="revelar">3 motivos para Garapuá entrar no seu roteiro</h3>
+        <p class="revelar"><span class="seta" aria-hidden="true">↑</span> Repara nas fotos passando aí em cima: ninguém posou para catálogo. São clientes da Raízes vivendo, de verdade, cada um destes motivos.</p>
+      </div>
       <div class="motivos">
-        <div class="motivo revelar"><span>Boa comida</span>comida da região e frutas da época, como o caju</div>
-        <div class="motivo revelar"><span>Passeios incríveis</span>mangue, trilhas e mar no mesmo dia</div>
-        <div class="motivo revelar"><span>Praia de tirar o fôlego</span>águas calmas para família e amigos</div>
+        <div class="motivo revelar"><span>Sabor de quem é daqui</span><p>Moqueca de frutos do mar chegando borbulhando à mesa e caju colhido no pé quando é época. Em Garapuá, o almoço faz parte do passeio.</p></div>
+        <div class="motivo revelar"><span>Mangue, trilha e mar no mesmo dia</span><p>Remar entre as raízes do manguezal, segurar um siri na mão, acelerar o quadriciclo na trilha e pedalar sobre a água. Tudo com guia que cresceu aqui.</p></div>
+        <div class="motivo revelar"><span>Água que parece piscina</span><p>Mar calmo e transparente, coqueiral até a areia e espaço de sobra para as crianças. Daquelas praias que fazem a família inteira pedir só mais uma hora.</p></div>
       </div>
       <!-- Depoimentos: cole aqui prints ou textos REAIS de clientes (com autorização) -->
       <div class="chips">
