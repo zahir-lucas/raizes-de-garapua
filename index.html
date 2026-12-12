@@ -153,6 +153,20 @@
   .passo::before{counter-increment:p;content:counter(p);font-family:'Luckiest Guy',cursive;font-size:2.4rem;color:var(--mar);display:block;line-height:1;margin-bottom:.4rem}
   .passo h3{color:var(--fundo);margin-bottom:.3rem}
 
+  /* ===== Carrossel infinito (faixa de aluguéis) ===== */
+  .faixa{background:var(--sol);color:var(--fundo);padding-block:1.1rem;overflow:hidden;border-block:4px solid var(--fundo)}
+  .faixa-trilho{display:flex;width:max-content;animation:rolar 28s linear infinite}
+  .faixa:hover .faixa-trilho{animation-play-state:paused}
+  .faixa ul{display:flex;list-style:none;flex-shrink:0}
+  .faixa li{display:flex;align-items:center;gap:1.4rem;padding-right:1.4rem;font-family:'Luckiest Guy',cursive;font-size:clamp(1.4rem,1.1rem + 1.5vw,2.2rem);line-height:1;white-space:nowrap}
+  .faixa li svg{width:.8em;height:.8em;color:var(--mar)}
+  @keyframes rolar{to{transform:translateX(-50%)}}
+  @media (prefers-reduced-motion:reduce){
+    .faixa-trilho{animation:none;width:auto;flex-wrap:wrap;justify-content:center}
+    .faixa ul{flex-wrap:wrap;justify-content:center}
+    .faixa ul[aria-hidden]{display:none}
+  }
+
   /* ===== Prova social ===== */
   #prova{background:var(--fundo);color:#fff}
   #prova h2{color:var(--sol)}
@@ -426,6 +440,14 @@
       </div>
     </div>
   </section>
+
+  <!-- ===== CARROSSEL INFINITO ===== -->
+  <div class="faixa" aria-label="Aluguéis: Caiaque Simples, Caiaque Duplo, Stand-up, Bicicleta, Lancha, Quadriciclo">
+    <div class="faixa-trilho">
+      <ul><li>Caiaque Simples<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.6 6.9L22 9.3l-5.7 4.6L18.2 21 12 17l-6.2 4 1.9-7.1L2 9.3l7.4-.4z"/></svg></li><li>Caiaque Duplo<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.6 6.9L22 9.3l-5.7 4.6L18.2 21 12 17l-6.2 4 1.9-7.1L2 9.3l7.4-.4z"/></svg></li><li>Stand-up<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.6 6.9L22 9.3l-5.7 4.6L18.2 21 12 17l-6.2 4 1.9-7.1L2 9.3l7.4-.4z"/></svg></li><li>Bicicleta<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.6 6.9L22 9.3l-5.7 4.6L18.2 21 12 17l-6.2 4 1.9-7.1L2 9.3l7.4-.4z"/></svg></li><li>Lancha<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.6 6.9L22 9.3l-5.7 4.6L18.2 21 12 17l-6.2 4 1.9-7.1L2 9.3l7.4-.4z"/></svg></li><li>Quadriciclo<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.6 6.9L22 9.3l-5.7 4.6L18.2 21 12 17l-6.2 4 1.9-7.1L2 9.3l7.4-.4z"/></svg></li><li>Caiaque Simples<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.6 6.9L22 9.3l-5.7 4.6L18.2 21 12 17l-6.2 4 1.9-7.1L2 9.3l7.4-.4z"/></svg></li><li>Caiaque Duplo<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.6 6.9L22 9.3l-5.7 4.6L18.2 21 12 17l-6.2 4 1.9-7.1L2 9.3l7.4-.4z"/></svg></li><li>Stand-up<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.6 6.9L22 9.3l-5.7 4.6L18.2 21 12 17l-6.2 4 1.9-7.1L2 9.3l7.4-.4z"/></svg></li><li>Bicicleta<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.6 6.9L22 9.3l-5.7 4.6L18.2 21 12 17l-6.2 4 1.9-7.1L2 9.3l7.4-.4z"/></svg></li><li>Lancha<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.6 6.9L22 9.3l-5.7 4.6L18.2 21 12 17l-6.2 4 1.9-7.1L2 9.3l7.4-.4z"/></svg></li><li>Quadriciclo<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.6 6.9L22 9.3l-5.7 4.6L18.2 21 12 17l-6.2 4 1.9-7.1L2 9.3l7.4-.4z"/></svg></li></ul>
+      <ul aria-hidden="true"><li>Caiaque Simples<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.6 6.9L22 9.3l-5.7 4.6L18.2 21 12 17l-6.2 4 1.9-7.1L2 9.3l7.4-.4z"/></svg></li><li>Caiaque Duplo<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.6 6.9L22 9.3l-5.7 4.6L18.2 21 12 17l-6.2 4 1.9-7.1L2 9.3l7.4-.4z"/></svg></li><li>Stand-up<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.6 6.9L22 9.3l-5.7 4.6L18.2 21 12 17l-6.2 4 1.9-7.1L2 9.3l7.4-.4z"/></svg></li><li>Bicicleta<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.6 6.9L22 9.3l-5.7 4.6L18.2 21 12 17l-6.2 4 1.9-7.1L2 9.3l7.4-.4z"/></svg></li><li>Lancha<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.6 6.9L22 9.3l-5.7 4.6L18.2 21 12 17l-6.2 4 1.9-7.1L2 9.3l7.4-.4z"/></svg></li><li>Quadriciclo<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.6 6.9L22 9.3l-5.7 4.6L18.2 21 12 17l-6.2 4 1.9-7.1L2 9.3l7.4-.4z"/></svg></li><li>Caiaque Simples<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.6 6.9L22 9.3l-5.7 4.6L18.2 21 12 17l-6.2 4 1.9-7.1L2 9.3l7.4-.4z"/></svg></li><li>Caiaque Duplo<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.6 6.9L22 9.3l-5.7 4.6L18.2 21 12 17l-6.2 4 1.9-7.1L2 9.3l7.4-.4z"/></svg></li><li>Stand-up<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.6 6.9L22 9.3l-5.7 4.6L18.2 21 12 17l-6.2 4 1.9-7.1L2 9.3l7.4-.4z"/></svg></li><li>Bicicleta<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.6 6.9L22 9.3l-5.7 4.6L18.2 21 12 17l-6.2 4 1.9-7.1L2 9.3l7.4-.4z"/></svg></li><li>Lancha<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.6 6.9L22 9.3l-5.7 4.6L18.2 21 12 17l-6.2 4 1.9-7.1L2 9.3l7.4-.4z"/></svg></li><li>Quadriciclo<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.6 6.9L22 9.3l-5.7 4.6L18.2 21 12 17l-6.2 4 1.9-7.1L2 9.3l7.4-.4z"/></svg></li></ul>
+    </div>
+  </div>
 
   <!-- ===== PROVA SOCIAL ===== -->
   <section id="prova">
