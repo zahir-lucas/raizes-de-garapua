@@ -94,7 +94,14 @@
 
   /* ===== Benefícios ===== */
   .grid{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
-  #beneficios .grid{gap:.9rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}
+  .ben-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,360px);gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
+  #beneficios .grid{gap:.9rem;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ben-foto img{width:100%;height:auto;aspect-ratio:703/870;object-fit:cover;border-radius:24px;box-shadow:0 18px 40px rgba(11,53,80,.25);border:5px solid #fff}
+  @media (max-width:900px){
+    .ben-layout{grid-template-columns:1fr}
+    .ben-foto{order:-1;max-width:420px;width:100%;margin-inline:auto}
+  }
+  @media (max-width:520px){#beneficios .grid{grid-template-columns:1fr}}
   .beneficio{background:#fff;border-radius:16px;padding:1.1rem 1.2rem;box-shadow:var(--sombra);border-top:4px solid var(--mar)}
   .beneficio h3{font-size:1.02rem;color:var(--fundo);margin-bottom:.25rem}
   .beneficio p{font-size:.93rem;line-height:1.5;opacity:.85}
@@ -325,7 +332,8 @@
 
   <!-- ===== BENEFÍCIOS ===== -->
   <section id="beneficios">
-    <div class="wrap">
+    <div class="wrap ben-layout">
+      <div class="ben-texto">
       <span class="tag">Por que a Raízes</span>
       <h2 class="display revelar">Passeio com raiz, não roteiro de catálogo</h2>
       <p class="lead revelar">A gente criou o passeio do manguezal e conhece cada trilha, maré e praia do arquipélago de Tinharé. Você só precisa chegar.</p>
@@ -335,6 +343,10 @@
         <article class="beneficio revelar"><h3>Do rápido ao dia inteiro</h3><p>Tem opção curta para encaixar na programação e expedição completa para quem quer explorar.</p></article>
         <article class="beneficio revelar"><h3>English guide</h3><p>Atendemos turistas estrangeiros. Tell us you speak English and we'll handle the rest.</p></article>
       </div>
+      </div>
+      <figure class="ben-foto revelar">
+        <img src="midia/comece-por-aqui.jpg" alt="Cliente de chapéu de palha sorrindo com a praia de Morro de São Paulo ao fundo" width="703" height="870" loading="lazy" decoding="async">
+      </figure>
     </div>
   </section>
 
