@@ -232,6 +232,11 @@
   .lojinha h2{font-size:clamp(1.6rem,1.2rem + 1.6vw,2.3rem);color:var(--fundo);margin-bottom:.4rem;text-wrap:balance}
   .lojinha p{max-width:56ch;font-weight:600;opacity:.9}
   .lojinha .btn{white-space:nowrap}
+  .lojinha-fotos{grid-column:1/-1;list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.9rem;margin-top:.5rem}
+  .lojinha-fotos li{background:#fff;border-radius:16px;padding:.45rem .45rem .6rem;box-shadow:0 6px 16px rgba(11,53,80,.15)}
+  .lojinha-fotos img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top;border-radius:11px;display:block}
+  .lojinha-fotos span{display:block;text-align:center;font-weight:800;font-size:.9rem;margin-top:.45rem}
+  @media (max-width:820px){.lojinha-fotos{grid-template-columns:repeat(2,minmax(0,1fr))}}
   @media (max-width:820px){
     .lojinha{grid-template-columns:auto 1fr}
     .lojinha .btn{grid-column:1/-1;justify-self:start}
@@ -555,9 +560,10 @@
         <div class="lojinha-texto">
           <span class="tag">Lojinha Raízes de Garapuá</span>
           <h2 class="display">Leve um pedacinho de Garapuá pra casa</h2>
-          <p>O passeio acaba, mas a lembrança fica. Na nossa lojinha tem recordação com a cara da ilha e a marca de quem te mostrou o manguezal. Presente perfeito para você ou para quem ficou com inveja das suas fotos.</p>
+          <p>O passeio acaba, mas a lembrança fica. Peças de crochê feitas à mão, ecobags do Manguezal de Águas Cristalinas e chaveiros com a nossa marca. Presente perfeito para você ou para quem ficou com inveja das suas fotos.</p>
         </div>
         <a class="btn btn-dark js-whats" data-msg="Olá! Quero ver os itens da Lojinha de Lembranças da Raízes de Garapuá." href="#"><svg><use href="#whats"/></svg>Adquira a sua lembrança</a>
+        <ul class="lojinha-fotos"><li><img src="midia/lojinha/croche-casa.jpg" alt="Caminho de mesa e sousplats de crochê com estrela, peixe e flores" loading="lazy" decoding="async"><span>Crochê para a casa</span></li><li><img src="midia/lojinha/ecobags.jpg" alt="Ecobags de tecido cru com a arte do Manguezal de Águas Cristalinas" loading="lazy" decoding="async"><span>Ecobags</span></li><li><img src="midia/lojinha/chaveiros.jpg" alt="Chaveiros de acrílico e abridores de garrafa da Raízes de Garapuá" loading="lazy" decoding="async"><span>Chaveiros</span></li><li><img src="midia/lojinha/chaveiros-croche.jpg" alt="Chaveiros de crochê em forma de água-viva e estrela-do-mar" loading="lazy" decoding="async"><span>Chaveiros de crochê</span></li></ul>
       </div>
     </div>
   </section>
