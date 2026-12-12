@@ -154,11 +154,11 @@
   .passo h3{color:var(--fundo);margin-bottom:.3rem}
 
   /* ===== Carrossel infinito (faixa de aluguéis) ===== */
-  .faixa{background:var(--sol);color:var(--fundo);padding-block:1.1rem;overflow:hidden;border-block:4px solid var(--fundo)}
+  .faixa{background:var(--sol);color:var(--fundo);padding-block:.55rem;overflow:hidden;border-block:3px solid var(--fundo)}
   .faixa-trilho{display:flex;width:max-content;animation:rolar 28s linear infinite}
   .faixa:hover .faixa-trilho{animation-play-state:paused}
   .faixa ul{display:flex;list-style:none;flex-shrink:0}
-  .faixa li{display:flex;align-items:center;gap:1.4rem;padding-right:1.4rem;font-family:'Luckiest Guy',cursive;font-size:clamp(1.4rem,1.1rem + 1.5vw,2.2rem);line-height:1;white-space:nowrap}
+  .faixa li{display:flex;align-items:center;gap:1rem;padding-right:1rem;font-family:'Luckiest Guy',cursive;font-size:clamp(1rem,.9rem + .6vw,1.35rem);line-height:1;white-space:nowrap}
   .faixa li svg{width:.8em;height:.8em;color:var(--mar)}
   @keyframes rolar{to{transform:translateX(-50%)}}
   @media (prefers-reduced-motion:reduce){
